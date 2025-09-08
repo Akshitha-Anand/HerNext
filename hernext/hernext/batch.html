@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>HerNext - Alumni Details</title>
+    <link rel="stylesheet" href="/hernext/css/style.css"/>
+</head>
+
+<body>
+    <header>
+        <img src="/hernext/assets/logo.png" alt="HerNext Logo" class="logo"/>
+        <span class="gradient-text">HerNext</span>
+    </header>
+
+    <nav>
+        <a href="achievements.html">Achievements</a>
+        <a href="forum.html">Discussion Forum</a>
+        <a href="batch.html">Batch Details</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <div class="container">
+        <h2>Alumni Details</h2>
+
+        <input type="text" id="search-bar" placeholder="Search by name, domain, role..." />
+
+        <div id="batch-cards">
+            <!-- Example batch cards -->
+            <div class="batch-card" data-batch="Batch 27">Batch 27</div>
+            <div class="batch-card" data-batch="Batch 28">Batch 28</div>
+        </div>
+
+        <div id="batch-details" style="display: none;">
+            <h3 id="batch-title"></h3>
+            <div id="alumni-list"></div>
+        </div>
+    </div>
+
+    <script src="/hernext/js/batch.js"></script>
+</body>
+
+</html>

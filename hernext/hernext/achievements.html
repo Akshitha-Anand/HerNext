@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>HerNext - Achievements</title>
+    <link rel="stylesheet" href="/hernext/css/style.css"/>
+</head>
+
+<body>
+    <header>
+        <img src="assets/logo.png" alt="HerNext Logo" class="logo"/>
+        <span class="gradient-text">HerNext</span>
+    </header>
+
+    <nav>
+        <a href="achievements.html">Achievements</a>
+        <a href="forum.html">Discussion Forum</a>
+        <a href="batch.html">Batch Details</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <div class="container">
+        <h2>Achievements</h2>
+
+        <form id="new-post-form">
+            <textarea id="post-text" placeholder="Share your achievement..." required></textarea>
+            <input type="file" id="post-image"/>
+            <button type="submit">Post Achievement</button>
+        </form>
+
+        <div id="posts-container">
+            <p>No posts yet. Be the first to share an achievement!</p>
+        </div>
+    </div>
+
+    <script src="/hernext/js/achievements.js"></script>
+</body>
+</html>

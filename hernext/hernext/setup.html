@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>HerNext - Setup Profile</title>
+    <link rel="stylesheet" href="/hernext/css/style.css"/>
+</head>
+
+<body>
+    <header>
+        <img src="/hernext/assets/logo.png" alt="HerNext Logo" class="logo"/>
+        <span class="gradient-text">HerNext</span>
+    </header>
+
+    <div class="form-container">
+        <h2>Complete Your Profile</h2>
+        <form id="setup-form">
+            <input type="text" id="domainOfInterest" placeholder="Domain of Interest" required/>
+            <input type="text" id="linkedinProfile" placeholder="LinkedIn Profile URL"/>
+            <textarea id="professionalBio" placeholder="Professional Bio" required></textarea>
+            <input type="text" id="keySkills" placeholder="Key Skills (comma separated)" required/>
+            <label><input type="checkbox" id="notWorking"/> Not Working</label>
+            <input type="text" id="currentRole" placeholder="Current Role"/>
+            <input type="text" id="currentCompany" placeholder="Current Company"/>
+            <button type="submit">Complete Setup</button>
+        </form>
+    </div>
+
+    <script src="/hernext/js/main.js"></script>
+</body>
+</html>

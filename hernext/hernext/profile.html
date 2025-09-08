@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>HerNext - Profile</title>
+    <link rel="stylesheet" href="/hernext/css/style.css"/>
+</head>
+
+<body>
+    <header>
+        <img src="/hernext/assets/logo.png" alt="HerNext Logo" class="logo"/>
+        <span class="gradient-text">HerNext</span>
+    </header>
+
+    <nav>
+        <a href="achievements.html">Achievements</a>
+        <a href="forum.html">Discussion Forum</a>
+        <a href="batch.html">Batch Details</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <div class="container">
+        <h2>Your Profile</h2>
+
+        <div id="profile-info">
+            <p><strong>Name:</strong> <span id="profile-name"></span></p>
+            <p><strong>Email:</strong> <span id="profile-email"></span></p>
+            <p><strong>Domain of Interest:</strong> <span id="profile-domain"></span></p>
+            <p><strong>LinkedIn:</strong> <span id="profile-linkedin"></span></p>
+            <p><strong>Professional Bio:</strong> <span id="profile-bio"></span></p>
+            <p><strong>Key Skills:</strong> <span id="profile-skills"></span></p>
+            <button id="edit-profile-btn">Edit Profile</button>
+        </div>
+
+        <form id="edit-profile-form" style="display: none;">
+            <input type="text" id="edit-domain" placeholder="Domain of Interest"/>
+            <input type="url" id="edit-linkedin" placeholder="LinkedIn URL"/>
+            <textarea id="edit-bio" placeholder="Professional Bio"></textarea>
+            <input type="text" id="edit-skills" placeholder="Key Skills (comma separated)"/>
+            <button type="submit">Save Changes</button>
+        </form>
+
+        <h3>Suggested Profiles</h3>
+        <div id="suggested-profiles">
+            <p>No suggested profiles yet.</p>
+        </div>
+    </div>
+
+    <script src="/hernext/js/profile.js"></script>
+</body>
+
+</html>
